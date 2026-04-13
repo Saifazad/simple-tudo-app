@@ -71,8 +71,10 @@ class _MobileState extends State<Mobile> {
     return Scaffold(
       backgroundColor: Colors.deepPurple[200],
       appBar: AppBar(
-        title: Text("Simple Tudo"),
+        title: Text("Simple Tudo App"),
         backgroundColor: Colors.deepPurple,
+
+
         foregroundColor: Colors.white,
       ),
       body: Container(
